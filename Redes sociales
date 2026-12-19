@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REDES SOCIALES | Alberto</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      padding: 24px; color: #fff; font-family: Arial, sans-serif;
+      background: radial-gradient(circle at top, #242044 0, #0b0b12 45%, #050507 100%);
+    }
+    .panel {
+      width: 100%; max-width: 420px; text-align: center; padding: 32px 24px;
+      border: 1px solid #343044; border-radius: 24px;
+      background: rgba(17, 17, 26, .92); box-shadow: 0 0 35px #8b35ff22;
+    }
+    .avatar {
+      width: 88px; height: 88px; margin: 0 auto 18px; border-radius: 50%;
+      display: grid; place-items: center; font-size: 36px; font-weight: 800;
+      color: #fff; background: linear-gradient(135deg, #ff2d9b, #7b35ff, #00d9ff);
+      box-shadow: 0 0 24px #a23cff55;
+    }
+    h1 { margin: 0; font-size: 28px; letter-spacing: 2px; }
+    p { color: #b9b7c9; margin: 10px 0 26px; }
+    .links { display: grid; gap: 14px; }
+    a {
+      display: block; padding: 16px; border-radius: 14px; text-decoration: none;
+      font-weight: bold; color: white; border: 1px solid #3b3850;
+      transition: transform .15s, box-shadow .15s;
+    }
+    a:hover { transform: translateY(-2px); box-shadow: 0 0 18px #8b35ff55; }
+    .tiktok { background: linear-gradient(90deg, #111, #29202d); }
+    .youtube { background: linear-gradient(90deg, #8d101a, #d51b2a); }
+    .twitch { background: linear-gradient(90deg, #4b248d, #7538cf); }
+    footer { margin-top: 24px; color: #777487; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <div class="avatar">A</div>
+    <h1>REDES SOCIALES</h1>
+    <p>¡Sígueme en mis redes! · Alberto</p>
+    <div class="links">
+      <a class="tiktok" href="https://www.tiktok.com/@alberto_craft0" target="_blank" rel="noopener noreferrer">♪ TikTok · @alberto_craft0</a>
+      <a class="youtube" href="https://www.youtube.com/@Alberto_craft0" target="_blank" rel="noopener noreferrer">▶ YouTube · @Alberto_craft0</a>
+      <a class="twitch" href="https://m.twitch.tv/alberto_craft0?sr=a&amp;desktop-redirect=true" target="_blank" rel="noopener noreferrer">▣ Twitch · @alberto_craft0</a>
+    </div>
+    <footer>Hecho para Alberto ✨</footer>
+  </main>
+</body>
+</html>
